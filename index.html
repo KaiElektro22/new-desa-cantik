@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Desa Cantik</title>
+    <!-- Meta SEO & Social Sharing -->
+
+    <meta name="twitter:image" content="image/descan.png" />
+    <link rel="icon" type="image/png" href="image/descan.png" />
+
+    <!-- AOS css -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- tailwind css -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Icon fontawesome-->
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- style font -->
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+      * {
+        font-family: "Ubuntu", sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-gray-800 transition-colors duration-300">
+    <!-- header konten  -->
+    <header
+      class="fixed z-30 flex w-full items-center justify-between bg-blue-800 backdrop-blur-md"
+    >
+      <!-- <div class="flex h-16 w-full items-center justify-between"> -->
+      <div class="flex items-center gap-[8px] pl-8 lg:pl-20">
+        <!-- logo -->
+        <div
+          class="flex h-14 w-14 items-center justify-center overflow-hidden rounded-full"
+        >
+          <img
+            src="image/logobps.png"
+            class="logo-img h-12 w-12 object-contain"
+            alt="Logo"
+          />
+        </div>
+
+        <!-- nama intansi -->
+        <span class="text-base font-bold text-white lg:text-lg">
+          Badan Pusat Statistik Provinsi Gorontalo
+        </span>
+      </div>
+      <!-- navigasi button desktop, tablet dan laptop -->
+      <nav
+        class="flex hidden items-center space-x-8 pr-10 font-normal text-gray-700 md:flex lg:pr-20 lg:text-base"
+      >
+        <a class="text-white transition" href="#home" data-scrollspy> Home </a>
+        <a class="text-white transition" href="#materi" data-scrollspy>
+          Materi
+        </a>
+
+        <a class="text-white transition" href="#faq" data-scrollspy> FAQ </a>
+      </nav>
+
+      <!-- hamburger menu untuk mobile -->
+      <div class="flex items-center px-2 md:hidden lg:pr-20">
+        <button
+          class="text-white focus:outline-none"
+          id="mobile-menu-toggle"
+          aria-label="Buka menu"
+        >
+          <svg
+            class="h-8 w-8"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16m-7 6h7"
+            ></path>
+          </svg>
+        </button>
+      </div>
+      <!-- Mobile Navigation Menu Dropdown -->
+      <div
+        id="mobile-menu"
+        class="animate__animated animate__fadeInDown sd:hidden absolute left-0 top-full hidden w-full shadow-md"
+      >
+        <a
+          class="block border-b border-gray-200 px-4 py-3 font-normal text-gray-700 hover:bg-blue-50 hover:text-blue-800"
+          href="#home"
+          >Home</a
+        >
+        <a
+          class="block border-b border-gray-200 px-4 py-3 font-normal text-gray-700 hover:bg-blue-50 hover:text-blue-800"
+          href="#materi"
+          >Materi</a
+        >
+
+        <a
+          class="block border-b border-gray-200 px-4 py-3 font-normal text-gray-700 hover:bg-blue-50 hover:text-blue-800"
+          href="#faq"
+          >Faq</a
+        >
+      </div>
+    </header>
+
+    <!-- main content -->
+    <main class="w-full flex-1">
+      <!-- Hero Section -->
+      <section
+        id="home"
+        class="relative flex min-h-[100vh] items-center justify-center pt-24"
+        data-aos="fade-in"
+        data-aos-duration="1500"
+      >
+        <div class="absolute inset-0">
+          <img
+            src="image/indah.jpg"
+            alt="Ilustrasi Descan"
+            class="h-full w-full object-cover opacity-30"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-black/60 to-pink-500/40"
+          ></div>
+        </div>
+        <div
+          class="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center justify-between md:flex-row lg:px-10 md:px-10"
+        >
+          <div class="space-y-6 text-center md:w-1/2 md:text-left">
+            <h1
+              class="text-4xl font-extrabold leading-tight text-gray-800 drop-shadow-lg md:text-5xl"
+            >
+              Program <br />
+              <span class="text-blue-800">Desa Cantik</span>
+            </h1>
+            <p class="text-lg text-gray-700">
+              Program Pembinaan Desa Cinta Statistik BPS Provinsi Gorontalo.
+            </p>
+            <a
+              href="#materi"
+              class="inline-block transform rounded-full bg-yellow-300 px-8 py-3 font-bold text-purple-800 shadow-lg transition hover:scale-105 hover:bg-yellow-400"
+              >Baca Selengkapnya</a
+            >
+          </div>
+          <div class="mt-10 flex justify-center md:mt-0 md:w-1/2">
+            <img
+              src="image/indah.jpg"
+              alt="Ilustrasi Descan"
+              class="w-full max-w-xs rounded-2xl border-4 border-white/40 shadow-xl"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Materi & Arsip Descan Section. + Monitoring, Penilaian dan Kategori section-->
+      <section id="materi" class="bg-white px-8 py-14 md:px-0">
+        <div
+          class="container mx-auto px-4"
+          data-aos="fade-up"
+          data-aos-duration="1000"
+        >
+          <h2 class="mb-8 text-center text-3xl font-extrabold text-gray-800">
+            Materi & Arsip Descan
+          </h2>
+          <p class="mb-12 text-center text-lg text-gray-600">
+            Kumpulan materi, bahan, daftar pembina dan arsip dokumentasi program
+            Desa Cantik.
+          </p>
+          <!-- materi  -->
+          <div class="mb-20 grid grid-cols-1 gap-8 md:grid-cols-2">
+            <!-- Card 1 -->
+            <div
+              class="group relative overflow-hidden rounded-2xl border-t-4 border-blue-600 ring-blue-600 bg-white p-4 md:p-6 shadow transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
+            >
+              <div class="mb-4 flex items-center gap-4">
+                <div
+                  class="rounded-full bg-blue-100 p-3 text-blue-600 transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white"
+                  aria-hidden="true"
+                >
+                  <i class="fas fa-book-open text-xl"></i>
+                </div>
+                <h3
+                  class="text-lg font-semibold text-gray-800 transition-colors duration-300 group-hover:text-blue-600"
+                >
+                  Materi & Bahan Program Descan
+                </h3>
+              </div>
+              <p class="mb-6 text-sm leading-relaxed text-gray-600">
+                Kumpulan materi pelatihan dan bahan ajar Descan untuk berbagai
+                topik penting.
+              </p>
+              <a
+                href="https://drive.google.com/drive/u/0/folders/1zB3pgBa8e-5QTXdOa_5Z8oqMha2njU0J"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Lihat Materi & Bahan Program Descan"
+                class="inline-flex items-center gap-2 rounded-full bg-blue-600 px-5 py-2 text-sm font-medium text-white transition-colors duration-300 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400"
+              >
+                <i class="fas fa-download" aria-hidden="true"></i> Lihat Materi
+              </a>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="group relative overflow-hidden rounded-2xl border-t-4 border-pink-500 bg-white p-4 md:p-6 shadow transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
+            >
+              <div class="mb-4 flex items-center gap-4">
+                <div
+                  class="rounded-full bg-pink-100 p-3 text-pink-500 transition-all duration-300 group-hover:bg-pink-500 group-hover:text-white"
+                  aria-hidden="true"
+                >
+                  <i class="fas fa-users text-xl"></i>
+                </div>
+                <h3
+                  class="text-lg font-semibold text-gray-800 transition-colors duration-300 group-hover:text-pink-500"
+                >
+                  Daftar Pembina Descan
+                </h3>
+              </div>
+              <p class="mb-6 text-sm leading-relaxed text-gray-600">
+                Daftar lengkap nama dan kontak pembina program Descan secara
+                terstruktur.
+              </p>
+              <a
+                href="https://docs.google.com/spreadsheets/d/156tUxOAhqQSrV_I9t1wRB7ZeeR3hlLylp1S8mQ_8ezY/edit?gid=968460931#gid=968460931"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Lihat Daftar Pembina Descan"
+                class="inline-flex items-center gap-2 rounded-full bg-pink-500 px-5 py-2 text-sm font-medium text-white transition-colors duration-300 hover:bg-pink-600 focus:outline-none focus:ring-2 focus:ring-pink-300"
+              >
+                <i class="fas fa-eye" aria-hidden="true"></i> Lihat Daftar
+              </a>
+            </div>
+          </div>
+
+          <!-- Arsip Dokumen Descan -->
+          <div
+            class="mx-auto grid max-w-5xl gap-8 p-6 text-center sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+          >
+            <!-- Card Descan 21 -->
+            <div
+              class="relative mx-auto flex min-h-[320px] max-w-xs flex-col items-center justify-center overflow-hidden rounded-2xl border border-blue-200 bg-white shadow transition hover:scale-105"
+              data-aos="zoom-in"
+              data-aos-duration="800"
+            >
+              <img
+                class="h-40 w-full rounded-t-2xl object-cover"
+                src="image/indah.jpg"
+                alt="Descan 21"
+              />
+              <div class="flex w-full flex-col items-center justify-center p-6">
+                <h3 class="mb-2 text-lg font-bold text-blue-800">
+                  Descan 2021
+                </h3>
+                <p class="mb-4 text-center text-sm text-gray-700">
+                  Arsip dokumen dan materi program Descan tahun 2021 yang
+                  mencakup berbagai topik penting.
+                </p>
+                <a
+                  href="https://drive.google.com/drive/u/0/folders/1t5SfMo3A97jGjevoZgtUOOvVwdHPRhPa"
+                  class="inline-flex items-center gap-2 font-semibold text-blue-800 hover:underline"
+                  target="_blank"
+                  aria-label="Lihat Descan"
+                >
+                  <i class="fas fa-arrow-right"></i>
+                  Lihat Arsip
+                </a>
+              </div>
+            </div>
+            <!-- Card Descan 22 -->
+            <div
+              class="relative mx-auto flex min-h-[320px] max-w-xs flex-col items-center justify-center overflow-hidden rounded-2xl border border-blue-200 bg-white shadow transition hover:scale-105"
+              data-aos="zoom-in"
+              data-aos-duration="800"
+            >
+              <img
+                class="h-40 w-full rounded-t-2xl object-cover"
+                src="image/indah.jpg"
+                alt="Descan 22"
+              />
+              <div class="flex w-full flex-col items-center justify-center p-6">
+                <h3 class="mb-2 text-lg font-bold text-blue-800">
+                  Descan 2022
+                </h3>
+                <p class="mb-4 text-center text-sm text-gray-700">
+                  Arsip dokumen dan materi program Descan tahun 2022 yang
+                  mencakup berbagai topik penting.
+                </p>
+                <a
+                  href="https://drive.google.com/drive/u/0/folders/1VxpbYric02mjiAFhqaDc6lkUO2otlBrk"
+                  class="inline-flex items-center gap-2 font-semibold text-blue-800 hover:underline"
+                  target="_blank"
+                  aria-label="Lihat Descan"
+                >
+                  <i class="fas fa-arrow-right"></i>
+                  Lihat Arsip
+                </a>
+              </div>
+            </div>
+            <!-- Card Descan 23 -->
+            <div
+              class="relative mx-auto flex min-h-[320px] max-w-xs flex-col items-center justify-center overflow-hidden rounded-2xl border border-blue-200 bg-white shadow transition hover:scale-105"
+              data-aos="zoom-in"
+              data-aos-duration="800"
+            >
+              <img
+                class="h-40 w-full rounded-t-2xl object-cover"
+                src="image/indah.jpg"
+                alt="Descan 23"
+              />
+              <div class="flex w-full flex-col items-center justify-center p-6">
+                <h3 class="mb-2 text-lg font-bold text-blue-800">
+                  Descan 2023
+                </h3>
+                <p class="mb-4 text-center text-sm text-gray-700">
+                  Arsip dokumen dan materi program Descan tahun 2023 yang
+                  mencakup berbagai topik penting.
+                </p>
+                <a
+                  href="https://drive.google.com/drive/u/0/folders/1r1KwBvk6jVL-IylMys7z-jp0x9qxjJlC"
+                  class="inline-flex items-center gap-2 font-semibold text-blue-800 hover:underline"
+                  target="_blank"
+                  aria-label="Lihat Descan"
+                >
+                  <i class="fas fa-arrow-right"></i>
+                  Lihat Arsip
+                </a>
+                <!-- linknya  -->
+              </div>
+            </div>
+            <!-- Card Descan 24 -->
+            <div
+              class="relative mx-auto flex min-h-[320px] max-w-xs flex-col items-center justify-center overflow-hidden rounded-2xl border border-blue-200 bg-white shadow transition hover:scale-105"
+              data-aos="zoom-in"
+              data-aos-duration="800"
+            >
+              <img
+                class="h-40 w-full rounded-t-2xl object-cover"
+                src="image/indah.jpg"
+                alt="Descan 24"
+              />
+              <div class="flex w-full flex-col items-center justify-center p-6">
+                <h3 class="mb-2 text-lg font-bold text-blue-800">
+                  Descan 2024
+                </h3>
+                <p class="mb-4 text-center text-sm text-gray-700">
+                  Arsip dokumen dan materi program Descan tahun 2024 yang
+                  mencakup berbagai topik penting.
+                </p>
+                <a
+                  href="#"
+                  class="inline-flex items-center gap-2 font-semibold text-blue-800 hover:underline"
+                  target="_blank"
+                  aria-label="Lihat Descan"
+                >
+                  <i class="fas fa-arrow-right"></i>
+                  Lihat Arsip
+                </a>
+              </div>
+            </div>
+            <!-- Card Descan 25 -->
+            <div
+              class="relative mx-auto flex min-h-[320px] max-w-xs flex-col items-center justify-center overflow-hidden rounded-2xl border border-blue-200 bg-white shadow transition hover:scale-105"
+              data-aos="zoom-in"
+              data-aos-duration="800"
+            >
+              <img
+                class="h-40 w-full rounded-t-2xl object-cover"
+                src="image/indah.jpg"
+                alt="Descan 25"
+              />
+              <div class="flex w-full flex-col items-center justify-center p-6">
+                <h3 class="mb-2 text-lg font-bold text-blue-800">
+                  Descan 2025
+                </h3>
+                <p class="mb-4 text-center text-sm text-gray-700">
+                  Arsip dokumen dan materi program Descan tahun 2025 yang
+                  mencakup berbagai topik penting.
+                </p>
+                <a
+                  href="#"
+                  class="inline-flex items-center gap-2 font-semibold text-blue-800 hover:underline"
+                  target="_blank"
+                  aria-label="Lihat Descan"
+                >
+                  <i class="fas fa-arrow-right"></i>
+                  Lihat Arsip
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!--  -->
+
+          <!-- Monitoring, Aspek Penilaian, dan Kategori Penilaian -->
+          <div
+            class="mx-auto mt-10 max-w-5xl text-center"
+            data-aos="fade-up"
+            data-aos-duration="1000"
+          >
+            <h3
+              class="mb-8 text-3xl font-extrabold tracking-tight text-gray-800"
+            >
+              Monitoring, Aspek Penilaian, dan Dashboard Descan
+            </h3>
+            <p class="mx-auto mb-12 max-w-3xl text-lg text-gray-600">
+              Informasi lengkap mengenai monitoring, aspek penilaian, dan
+              dashboard program Descan.
+            </p>
+            <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 md:grid-cols-3">
+              <!-- Monitoring -->
+              <div
+                class="flex transform cursor-pointer flex-col items-center rounded-3xl border-2 border-blue-600 bg-white p-8 text-center shadow-xl transition-transform hover:scale-105 hover:shadow-2xl"
+                data-aos="fade-up"
+                data-aos-duration="800"
+              >
+                <i
+                  class="fas fa-check-circle mb-6 text-5xl text-blue-600"
+                  aria-hidden="true"
+                ></i>
+                <h4 class="mb-4 text-xl font-extrabold text-gray-900">
+                  Monitoring
+                </h4>
+                <p class="mb-6 max-w-xs text-sm text-gray-700">
+                  Proses pemantauan pelaksanaan program Descan secara berkala
+                  untuk memastikan target tercapai.
+                </p>
+                <a
+                  href="https://docs.google.com/spreadsheets/d/16CM-weP2OsP89E3ijY56E1GpyKhV3MjU/edit?gid=1149800369#gid=1149800369"
+                  class="inline-flex items-center gap-3 rounded-full bg-blue-600 px-6 py-3 font-semibold text-white shadow-md transition hover:bg-blue-700 focus:outline-none focus:ring-4 focus:ring-blue-300"
+                  aria-label="Lihat Monitoring"
+                  target="_blank"
+                >
+                  <i class="fas fa-arrow-right text-lg"></i> Lihat Monitoring
+                </a>
+              </div>
+
+              <!-- Aspek Penilaian -->
+              <div
+                class="flex transform cursor-pointer flex-col items-center rounded-3xl border-2 border-yellow-500 bg-white p-8 text-center shadow-xl transition-transform hover:scale-105 hover:shadow-2xl"
+                data-aos="fade-up"
+                data-aos-delay="100"
+                data-aos-duration="800"
+              >
+                <i
+                  class="fas fa-tasks mb-6 text-5xl text-yellow-500"
+                  aria-hidden="true"
+                ></i>
+                <h4 class="mb-4 text-xl font-extrabold text-gray-900">
+                  Aspek Penilaian
+                </h4>
+                <p class="mb-6 max-w-xs text-sm text-gray-700">
+                  Kriteria utama yang digunakan untuk menilai keberhasilan dan
+                  efektivitas program Descan.
+                </p>
+                <a
+                  href="https://docs.google.com/spreadsheets/d/1W9dHMZVQeS0DEK4xSt7soTj7Oe4O4YFa/edit?gid=1729210674#gid=1729210674"
+                  class="inline-flex items-center gap-3 rounded-full bg-yellow-500 px-6 py-3 font-semibold text-white shadow-md transition hover:bg-yellow-600 focus:outline-none focus:ring-4 focus:ring-yellow-300"
+                  aria-label="Lihat Penilaian"
+                  target="_blank"
+                >
+                  <i class="fas fa-arrow-right text-lg"></i> Lihat Penilaian
+                </a>
+              </div>
+
+              <!-- Dashboard -->
+              <div
+                class="flex transform cursor-pointer flex-col items-center rounded-3xl border-2 border-green-600 bg-white p-8 text-center shadow-xl transition-transform hover:scale-105 hover:shadow-2xl"
+                data-aos="fade-up"
+                data-aos-delay="200"
+                data-aos-duration="800"
+              >
+                <i
+                  class="fas fa-chart-line mb-6 text-5xl text-green-600"
+                  aria-hidden="true"
+                ></i>
+                <h4 class="mb-4 text-xl font-extrabold text-gray-900">
+                  Dashboard
+                </h4>
+                <p class="mb-6 max-w-xs text-sm text-gray-700">
+                  Perencanaan jadwal dan pembinaan dari program Descan dalam
+                  bentuk dashboard interaktif.
+                </p>
+                <a
+                  href="dashboard.html"
+                  class="inline-flex items-center gap-3 rounded-full bg-green-600 px-6 py-3 font-semibold text-white shadow-md transition hover:bg-green-700 focus:outline-none focus:ring-4 focus:ring-green-300"
+                  aria-label="Lihat Dashboard"
+                >
+                  <i class="fas fa-chart-bar text-lg"></i> Lihat Dashboard
+                </a>
+              </div>
+            </div>
+          </div>
+          <!--  -->
+        </div>
+      </section>
+
+      <!-- FAQ konten Section -->
+      <section id="faq" class="bg-white px-4 py-16 md:px-0">
+        <div
+          class="container mx-auto px-4"
+          data-aos="fade-up"
+          data-aos-duration="1000"
+        >
+          <h2 class="mb-10 text-center text-3xl font-extrabold text-gray-800">
+            FAQ
+          </h2>
+          <div class="mx-auto max-w-3xl space-y-6" id="faq-list">
+            <!-- FAQ 1 -->
+            <div
+              class="rounded-xl bg-gray-100 p-6 shadow border-b-4 border-gray-400"
+              data-aos="fade-up"
+              data-aos-duration="800"
+            >
+              <button
+                type="button"
+                class="flex w-full items-center justify-between text-left focus:outline-none"
+                onclick="toggleFaq(0)"
+              >
+                <h4 class="mb-2 text-lg font-bold text-gray-800">
+                  Apa itu Program Descan?
+                </h4>
+                <span
+                  class="ml-2 text-blue-700 transition-transform duration-200"
+                  id="faq-arrow-0"
+                  >&#9660;</span
+                >
+              </button>
+              <div class="faq-answer mt-2 text-gray-600" id="faq-answer-0">
+                Descan adalah program pembinaan statistik desa oleh BPS untuk
+                meningkatkan literasi data dan pengelolaan statistik di tingkat
+                desa.
+              </div>
+            </div>
+            <!-- FAQ 2 -->
+            <div
+              class="rounded-xl bg-gray-100 p-6 shadow border-b-4 border-gray-400"
+              data-aos="fade-up"
+              data-aos-duration="800"
+            >
+              <button
+                type="button"
+                class="flex w-full items-center justify-between text-left focus:outline-none"
+                onclick="toggleFaq(1)"
+              >
+                <h4 class="mb-2 text-lg font-bold text-gray-800">
+                  Bagaimana cara mengakses arsip materi?
+                </h4>
+                <span
+                  class="ml-2 text-blue-700 transition-transform duration-200"
+                  id="faq-arrow-1"
+                  >&#9660;</span
+                >
+              </button>
+              <div class="faq-answer mt-2 text-gray-600" id="faq-answer-1">
+                Klik pada bagian Materi & Arsip Descan, lalu pilih tahun yang
+                diinginkan untuk melihat dokumen terkait.
+              </div>
+            </div>
+            <!-- FAQ 3 -->
+            <div
+              class="rounded-xl bg-gray-100 p-6 shadow border-b-4 border-gray-400"
+              data-aos="fade-up"
+              data-aos-duration="800"
+            >
+              <button
+                type="button"
+                class="flex w-full items-center justify-between text-left focus:outline-none"
+                onclick="toggleFaq(2)"
+              >
+                <h4 class="mb-2 text-lg font-bold text-gray-800">
+                  Siapa saja yang dapat mengikuti program ini?
+                </h4>
+                <span
+                  class="ml-2 text-blue-700 transition-transform duration-200"
+                  id="faq-arrow-2"
+                  >&#9660;</span
+                >
+              </button>
+              <div class="faq-answer mt-2 text-gray-600" id="faq-answer-2">
+                Seluruh perangkat desa, masyarakat, dan pihak terkait di
+                Provinsi Gorontalo dapat mengikuti program Descan.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- tombol kembali ke atas   -->
+      <button
+        class="fixed bottom-20 right-6 scale-0 transform rounded-full bg-blue-600 p-3 text-white opacity-0 shadow-lg transition-all duration-300"
+        id="backToTopBtn"
+        aria-label="Kembali ke atas"
+      >
+        <i class="fas fa-arrow-up"></i>
+      </button>
+    </main>
+
+    <!-- Footer konten -->
+    <footer class="bg-gray-900 py-10 text-white">
+      <div
+        class="mx-auto grid max-w-7xl grid-cols-1 gap-10 border-t-4 border-blue-800 px-6 py-12 text-center md:grid-cols-3 md:text-left"
+      >
+        <div>
+          <h3 class="mb-4 text-xl font-semibold text-white">Kontak</h3>
+          <div class="space-y-3">
+            <!-- Kontak -->
+            <div
+              class="flex items-center justify-center gap-3 md:justify-start"
+            >
+              <span
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-blue-800 text-white"
+                ><i class="fas fa-phone-alt"></i
+              ></span>
+              <span>0811-431-0075</span>
+            </div>
+            <!-- email -->
+            <div
+              class="flex items-center justify-center gap-3 md:justify-start"
+            >
+              <span
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-blue-800 text-white"
+                ><i class="fas fa-envelope"></i
+              ></span>
+              <span>bps7500@bps.go.id</span>
+            </div>
+          </div>
+        </div>
+        <!-- Sosial Media -->
+        <div>
+          <h3 class="mb-4 text-xl font-semibold text-white">Sosial Media</h3>
+          <ul class="flex justify-center gap-4 md:justify-start">
+            <li>
+              <a
+                href="https://www.facebook.com/share/1Z4sUZLTHf/"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow transition-colors duration-200 hover:bg-[#1877f3] hover:text-white"
+                aria-label="Facebook"
+                target="_blank"
+                ><i class="fab fa-facebook-f fa-lg"></i
+              ></a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.instagram.com/bps_gorontalo?igsh=MWdqOXVwcGJ2eTI3Nw=="
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-pink-500 shadow transition-colors duration-200 hover:bg-[#e4405f] hover:text-white"
+                aria-label="Instagram"
+                target="_blank"
+                ><i class="fab fa-instagram fa-lg"></i
+              ></a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/@bpsprovgorontalo"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-red-600 shadow transition-colors duration-200 hover:bg-[#ff0000] hover:text-white"
+                aria-label="YouTube"
+                target="_blank"
+                ><i class="fab fa-youtube fa-lg"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+        <!-- Alamat -->
+        <div>
+          <h3 class="mb-4 text-xl font-semibold text-white">Alamat</h3>
+          <address class="space-y-2 not-italic">
+            <p>Jl. Prof. Dr. Aloe Saboe No.117</p>
+            <p>Toto Selatan, Kecamatan Kabila</p>
+            <p>Kabupaten Bone Bolango, Gorontalo 96128</p>
+            <p>Indonesia</p>
+          </address>
+        </div>
+      </div>
+
+      <div
+        class="mt-8 border-t border-gray-700 pt-6 text-center text-sm text-gray-500"
+      >
+        <div
+          class="animate__animated animate__fadeInUp inline-block rounded-xl bg-gradient-to-r from-blue-700 via-purple-500 to-pink-500 px-6 py-3 font-semibold text-white shadow-lg"
+        >
+          &copy; 2025 <span class="font-bold">BPS PROVINSI GORONTALO</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Animate.css for dropdown animation -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <!-- Scroll Reveal Animation -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- fungsional javascript -->
+    <script src="js/home.js"></script>
+  </body>
+</html>

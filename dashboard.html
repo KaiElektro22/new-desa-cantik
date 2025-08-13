@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Desa Cantik</title>
+    <!-- Meta SEO & Social Sharing -->
+
+    <meta name="twitter:image" content="image/descan.png" />
+    <link rel="icon" type="image/png" href="image/descan.png" />
+
+    <!-- AOS css -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- tailwind css -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Icon fontawesome-->
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- style font -->
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+      * {
+        font-family: "Ubuntu", sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body class="bg-white text-gray-800 transition-colors duration-300">
+    <!-- header konten  -->
+    <header
+      class="flex fixed z-30 w-full bg-blue-800 backdrop-blur-md items-center justify-between"
+    >
+      <!-- <div class="flex h-16 w-full items-center justify-between"> -->
+      <div class="flex gap-[8px] items-center pl-8 lg:pl-20">
+        <!-- logo -->
+        <div
+          class="w-14 h-14 rounded-full flex items-center justify-center overflow-hidden"
+        >
+          <img
+            src="image/logobps.png"
+            class="logo-img w-12 h-12 object-contain"
+            alt="Logo"
+          />
+        </div>
+
+        <!-- nama intansi -->
+        <span class="text-lg font-bold text-white">
+          Badan Pusat Statistik Provinsi Gorontalo
+        </span>
+      </div>
+    </header>
+    <!-- end header konten  -->
+    <!-- main konten -->
+    <main>
+      <!-- main konten -->
+      <section id="dashboard-cards" class="bg-gray-100 py-20">
+        <div class="container mx-auto px-8">
+          <h2 class="text-2xl font-bold text-center mb-10">Dashboard Descan</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+            <!-- Card Boalemo -->
+            <div
+              class="bg-white rounded-2xl shadow-lg p-6 flex flex-col gap-2 items-center hover:shadow-2xl border-b-4 border-gray-500 transition hover:scale-105 min-h-[420px]"
+              data-aos="fade-up"
+              data-aos-duration="900"
+            >
+              <!-- judul -->
+              <div class="mb-4 flex items-center gap-2">
+                <span
+                  class="inline-block bg-blue-100 text-blue-800 font-bold px-3 py-1 rounded-full text-xs"
+                  >7501</span
+                >
+                <h3 class="text-xl font-bold text-blue-800">Boalemo</h3>
+              </div>
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1 text-left">Jadwal:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
+                  <div>
+                    <span class="font-semibold text-blue-700"
+                      >Perencanaan:</span
+                    >
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Rapat Awal: 5 Januari 2023</li>
+                      <li>Penyusunan Rencana: 10 Januari 2023</li>
+                      <li>Evaluasi: 15 Januari 2023</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <span class="font-semibold text-blue-700">Pembinaan:</span>
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Pelatihan Tim: 20 Januari 2023</li>
+                      <li>Monitoring: 25 Januari 2023</li>
+                      <li>Penilaian Akhir: 30 Januari 2023</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-3 w-full flex flex-col items-center">
+                <p class="font-semibold mb-1 text-center">Output:</p>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-md shadow hover:bg-blue-700 transition font-semibold gap-2 text-base"
+                  aria-label="Lihat Output"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  Lihat Output
+                </a>
+              </div>
+              <!-- Dokumentasi -->
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1">Dokumentasi:</p>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, -1)"
+                  >
+                    <i class="fas fa-chevron-left text-xs"></i>
+                  </button>
+                  <div
+                    class="overflow-x-auto no-scrollbar"
+                    style="scroll-behavior: smooth"
+                  >
+                    <div
+                      class="flex space-x-3 py-2 min-w-[250px] dokumentasi-scroll"
+                    >
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 1"
+                          class="w-full h-full object-cover rounded cursor-pointer"
+                          onclick="openImageModal('image/indah.jpg')"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 2"
+                          class="w-full h-full object-cover rounded cursor-pointer"
+                          onclick="openImageModal('image/indah.jpg')"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 3"
+                          class="w-full h-full object-cover rounded cursor-pointer"
+                          onclick="openImageModal('image/indah.jpg')"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 4"
+                          class="w-full h-full object-cover rounded cursor-pointer"
+                          onclick="openImageModal('image/indah.jpg')"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 5"
+                          class="w-full h-full object-cover rounded cursor-pointer"
+                          onclick="openImageModal('image/indah.jpg')"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, 1)"
+                  >
+                    <i class="fas fa-chevron-right text-xs"></i>
+                  </button>
+                </div>
+              </div>
+              <!--  -->
+              <div class="mt-auto pt-2">
+                <p class="font-semibold mb-1">Media Sosial:</p>
+                <div class="flex space-x-3">
+                  <a
+                    href="#"
+                    class="text-blue-500 hover:text-blue-700"
+                    aria-label="Facebook"
+                    ><i class="fab fa-facebook fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-pink-500 hover:text-pink-700"
+                    aria-label="Instagram"
+                    ><i class="fab fa-instagram fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-green-600 hover:text-green-800"
+                    aria-label="Website"
+                    ><i class="fas fa-globe fa-lg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- Card Kab. Gorontalo -->
+            <div
+              class="bg-white rounded-2xl shadow-lg p-6 flex gap-2 flex-col items-center hover:shadow-2xl border-b-4 border-gray-500 transition hover:scale-105 min-h-[420px]"
+              data-aos="fade-up"
+              data-aos-duration="900"
+            >
+              <div class="mb-4 flex items-center gap-2">
+                <span
+                  class="inline-block bg-blue-100 text-blue-800 font-bold px-3 py-1 rounded-full text-xs"
+                  >7502</span
+                >
+                <h3 class="text-xl font-bold text-blue-800">Kab. Gorontalo</h3>
+              </div>
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1 text-left">Jadwal:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                  <div>
+                    <span class="font-semibold text-blue-700"
+                      >Perencanaan:</span
+                    >
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Rapat Awal: 8 Januari 2023</li>
+                      <li>Penyusunan Rencana: 13 Januari 2023</li>
+                      <li>Evaluasi: 18 Januari 2023</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <span class="font-semibold text-blue-700">Pembinaan:</span>
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Pelatihan Tim: 23 Januari 2023</li>
+                      <li>Monitoring: 28 Januari 2023</li>
+                      <li>Penilaian Akhir: 2 Februari 2023</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-3 w-full flex flex-col items-center">
+                <p class="font-semibold mb-1 text-center">Output:</p>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-md shadow hover:bg-blue-700 transition font-semibold gap-2 text-base"
+                  aria-label="Lihat Output"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  Lihat Output
+                </a>
+              </div>
+              <!-- Dokumentasi -->
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1">Dokumentasi:</p>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, -1)"
+                  >
+                    <i class="fas fa-chevron-left text-xs"></i>
+                  </button>
+                  <div
+                    class="overflow-x-auto no-scrollbar"
+                    style="scroll-behavior: smooth"
+                  >
+                    <div
+                      class="flex space-x-3 py-2 min-w-[250px] dokumentasi-scroll"
+                    >
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 1"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 2"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 3"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 4"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 5"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, 1)"
+                  >
+                    <i class="fas fa-chevron-right text-xs"></i>
+                  </button>
+                </div>
+              </div>
+              <!-- medsos  -->
+              <div class="mt-auto pt-2">
+                <p class="font-semibold mb-1">Media Sosial:</p>
+                <div class="flex space-x-3">
+                  <a
+                    href="#"
+                    class="text-blue-500 hover:text-blue-700"
+                    aria-label="Facebook"
+                    ><i class="fab fa-facebook fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-pink-500 hover:text-pink-700"
+                    aria-label="Instagram"
+                    ><i class="fab fa-instagram fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-green-600 hover:text-green-800"
+                    aria-label="Website"
+                    ><i class="fas fa-globe fa-lg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- Card Pohuwato -->
+            <div
+              class="bg-white rounded-2xl shadow-lg p-6 flex flex-col gap-2 items-center hover:shadow-2xl border-b-4 border-gray-500 transition hover:scale-105 min-h-[420px]"
+              data-aos="fade-up"
+              data-aos-duration="900"
+            >
+              <div class="mb-4 flex items-center gap-2">
+                <span
+                  class="inline-block bg-blue-100 text-blue-800 font-bold px-3 py-1 rounded-full text-xs"
+                  >7503</span
+                >
+                <h3 class="text-xl font-bold text-blue-800">Pohuwato</h3>
+              </div>
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1 text-left">Jadwal:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+                  <div>
+                    <span class="font-semibold text-blue-700"
+                      >Perencanaan:</span
+                    >
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Rapat Awal: 12 Januari 2023</li>
+                      <li>Penyusunan Rencana: 17 Januari 2023</li>
+                      <li>Evaluasi: 22 Januari 2023</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <span class="font-semibold text-blue-700">Pembinaan:</span>
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Pelatihan Tim: 27 Januari 2023</li>
+                      <li>Monitoring: 1 Februari 2023</li>
+                      <li>Penilaian Akhir: 6 Februari 2023</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- link -->
+              <div class="mb-3">
+                <p class="font-semibold mb-1 text-center">Output:</p>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-md shadow hover:bg-blue-700 transition font-semibold gap-2 text-base"
+                  aria-label="Lihat Output"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  Lihat Output
+                </a>
+              </div>
+              <!-- Dokumentasi -->
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1">Dokumentasi:</p>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, -1)"
+                  >
+                    <i class="fas fa-chevron-left text-xs"></i>
+                  </button>
+                  <div
+                    class="overflow-x-auto no-scrollbar"
+                    style="scroll-behavior: smooth"
+                  >
+                    <div
+                      class="flex space-x-3 py-2 min-w-[250px] dokumentasi-scroll"
+                    >
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 1"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 2"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 3"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 4"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 5"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, 1)"
+                  >
+                    <i class="fas fa-chevron-right text-xs"></i>
+                  </button>
+                </div>
+              </div>
+              <!--  -->
+              <div class="mt-auto pt-2">
+                <p class="font-semibold mb-1">Media Sosial:</p>
+                <div class="flex space-x-3">
+                  <a
+                    href="#"
+                    class="text-blue-500 hover:text-blue-700"
+                    aria-label="Facebook"
+                    ><i class="fab fa-facebook fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-pink-500 hover:text-pink-700"
+                    aria-label="Instagram"
+                    ><i class="fab fa-instagram fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-green-600 hover:text-green-800"
+                    aria-label="Website"
+                    ><i class="fas fa-globe fa-lg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- Card Bone Bolango -->
+            <div
+              class="bg-white rounded-2xl shadow-lg p-6 flex flex-col gap-2 items-center hover:shadow-2xl border-b-4 border-gray-500 transition hover:scale-105 min-h-[420px]"
+              data-aos="fade-up"
+              data-aos-duration="900"
+            >
+              <!-- judul -->
+              <div class="mb-4 flex items-center gap-2">
+                <span
+                  class="inline-block bg-blue-100 text-blue-800 font-bold px-3 py-1 rounded-full text-xs"
+                  >7504</span
+                >
+                <h3 class="text-xl font-bold text-blue-800">Bone Bolango</h3>
+              </div>
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1 text-left">Jadwal:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
+                  <div>
+                    <span class="font-semibold text-blue-700"
+                      >Perencanaan:</span
+                    >
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Rapat Awal: 15 Januari 2023</li>
+                      <li>Penyusunan Rencana: 20 Januari 2023</li>
+                      <li>Evaluasi: 25 Januari 2023</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <span class="font-semibold text-blue-700">Pembinaan:</span>
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Pelatihan Tim: 30 Januari 2023</li>
+                      <li>Monitoring: 4 Februari 2023</li>
+                      <li>Penilaian Akhir: 9 Februari 2023</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-3 w-full flex flex-col items-center">
+                <p class="font-semibold mb-1 text-center">Output:</p>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-md shadow hover:bg-blue-700 transition font-semibold gap-2 text-base"
+                  aria-label="Lihat Output"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  Lihat Output
+                </a>
+              </div>
+              <!-- Dokumentasi -->
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1">Dokumentasi:</p>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, -1)"
+                  >
+                    <i class="fas fa-chevron-left text-xs"></i>
+                  </button>
+                  <div
+                    class="overflow-x-auto no-scrollbar"
+                    style="scroll-behavior: smooth"
+                  >
+                    <div
+                      class="flex space-x-3 py-2 min-w-[250px] dokumentasi-scroll"
+                    >
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 1"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 2"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 3"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 4"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 5"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, 1)"
+                  >
+                    <i class="fas fa-chevron-right text-xs"></i>
+                  </button>
+                </div>
+              </div>
+              <!-- medsos  -->
+              <div class="mt-auto pt-2">
+                <p class="font-semibold mb-1">Media Sosial:</p>
+                <div class="flex space-x-3">
+                  <a
+                    href="#"
+                    class="text-blue-500 hover:text-blue-700"
+                    aria-label="Facebook"
+                    ><i class="fab fa-facebook fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-pink-500 hover:text-pink-700"
+                    aria-label="Instagram"
+                    ><i class="fab fa-instagram fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-green-600 hover:text-green-800"
+                    aria-label="Website"
+                    ><i class="fas fa-globe fa-lg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- Card Gorontalo utara -->
+            <div
+              class="bg-white rounded-2xl shadow-lg p-6 flex flex-col gap-2 items-center hover:shadow-2xl border-b-4 border-gray-500 transition hover:scale-105 min-h-[420px]"
+              data-aos="fade-up"
+              data-aos-duration="900"
+            >
+              <!-- judul -->
+              <div class="mb-4 flex items-center gap-2">
+                <span
+                  class="inline-block bg-blue-100 text-blue-800 font-bold px-3 py-1 rounded-full text-xs"
+                  >7505</span
+                >
+                <h3 class="text-xl font-bold text-blue-800">Gorontalo Utara</h3>
+              </div>
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1 text-left">Jadwal:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
+                  <div>
+                    <span class="font-semibold text-blue-700"
+                      >Perencanaan:</span
+                    >
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Rapat Awal: 10 Januari 2023</li>
+                      <li>Penyusunan Rencana: 15 Januari 2023</li>
+                      <li>Evaluasi: 20 Januari 2023</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <span class="font-semibold text-blue-700">Pembinaan:</span>
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Pelatihan Tim: 25 Januari 2023</li>
+                      <li>Monitoring: 30 Januari 2023</li>
+                      <li>Penilaian Akhir: 5 Februari 2023</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-3 w-full flex flex-col items-center">
+                <p class="font-semibold mb-1 text-center">Output:</p>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-md shadow hover:bg-blue-700 transition font-semibold gap-2 text-base"
+                  aria-label="Lihat Output"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  Lihat Output
+                </a>
+              </div>
+              <!-- Dokumentasi -->
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1">Dokumentasi:</p>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, -1)"
+                  >
+                    <i class="fas fa-chevron-left text-xs"></i>
+                  </button>
+                  <div
+                    class="overflow-x-auto no-scrollbar"
+                    style="scroll-behavior: smooth"
+                  >
+                    <div
+                      class="flex space-x-3 py-2 min-w-[250px] dokumentasi-scroll"
+                    >
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 1"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 2"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 3"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 4"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 5"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, 1)"
+                  >
+                    <i class="fas fa-chevron-right text-xs"></i>
+                  </button>
+                </div>
+              </div>
+              <!-- medsos  -->
+              <div class="mt-auto pt-2">
+                <p class="font-semibold mb-1">Media Sosial:</p>
+                <div class="flex space-x-3">
+                  <a
+                    href="#"
+                    class="text-blue-500 hover:text-blue-700"
+                    aria-label="Facebook"
+                    ><i class="fab fa-facebook fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-pink-500 hover:text-pink-700"
+                    aria-label="Instagram"
+                    ><i class="fab fa-instagram fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-green-600 hover:text-green-800"
+                    aria-label="Website"
+                    ><i class="fas fa-globe fa-lg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <!-- Card Kota Gorontalo -->
+            <div
+              class="bg-white rounded-2xl shadow-lg p-6 flex flex-col gap-2 items-center hover:shadow-2xl border-b-4 border-gray-500 transition hover:scale-105 min-h-[420px]"
+              data-aos="fade-up"
+              data-aos-duration="900"
+            >
+              <!-- judul -->
+              <div class="mb-4 flex items-center gap-2">
+                <span
+                  class="inline-block bg-blue-100 text-blue-800 font-bold px-3 py-1 rounded-full text-xs"
+                  >7571</span
+                >
+                <h3 class="text-xl font-bold text-blue-800">Kota Gorontalo</h3>
+              </div>
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1 text-left">Jadwal:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
+                  <div>
+                    <span class="font-semibold text-blue-700"
+                      >Perencanaan:</span
+                    >
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Rapat Awal: 10 Januari 2023</li>
+                      <li>Penyusunan Rencana: 15 Januari 2023</li>
+                      <li>Evaluasi: 20 Januari 2023</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <span class="font-semibold text-blue-700">Pembinaan:</span>
+                    <ul class="ml-4 list-disc text-sm text-gray-700">
+                      <li>Pelatihan Tim: 25 Januari 2023</li>
+                      <li>Monitoring: 30 Januari 2023</li>
+                      <li>Penilaian Akhir: 5 Februari 2023</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-3 w-full flex flex-col items-center">
+                <p class="font-semibold mb-1 text-center">Output:</p>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center px-4 py-2 bg-blue-600 text-white rounded-md shadow hover:bg-blue-700 transition font-semibold gap-2 text-base"
+                  aria-label="Lihat Output"
+                >
+                  <i class="fas fa-external-link-alt"></i>
+                  Lihat Output
+                </a>
+              </div>
+              <!-- Dokumentasi -->
+              <div class="mb-3 w-full">
+                <p class="font-semibold mb-1">Dokumentasi:</p>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, -1)"
+                  >
+                    <i class="fas fa-chevron-left text-xs"></i>
+                  </button>
+                  <div
+                    class="overflow-x-auto no-scrollbar"
+                    style="scroll-behavior: smooth"
+                  >
+                    <div
+                      class="flex space-x-3 py-2 min-w-[250px] dokumentasi-scroll"
+                    >
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 1"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 2"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 3"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 4"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                      <div
+                        class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg flex flex-col items-center justify-center shadow hover:bg-blue-50 hover:shadow-lg transition group cursor-pointer"
+                        onclick="openImageModal('image/indah.jpg')"
+                      >
+                        <img
+                          src="image/indah.jpg"
+                          alt="Foto 5"
+                          class="w-full h-full object-cover rounded"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="bg-white rounded-full shadow p-1 text-blue-600 hover:bg-blue-100 focus:outline-none"
+                    onclick="scrollDokumentasi(this, 1)"
+                  >
+                    <i class="fas fa-chevron-right text-xs"></i>
+                  </button>
+                </div>
+              </div>
+              <!--  -->
+              <div class="mt-auto pt-2">
+                <p class="font-semibold mb-1">Media Sosial:</p>
+                <div class="flex space-x-3">
+                  <a
+                    href="#"
+                    class="text-blue-500 hover:text-blue-700"
+                    aria-label="Facebook"
+                    ><i class="fab fa-facebook fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-pink-500 hover:text-pink-700"
+                    aria-label="Instagram"
+                    ><i class="fab fa-instagram fa-lg"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="text-green-600 hover:text-green-800"
+                    aria-label="Website"
+                    ><i class="fas fa-globe fa-lg"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer konten -->
+    <footer class="bg-gray-900 py-10 text-white">
+      <div
+        class="mx-auto grid max-w-7xl grid-cols-1 gap-10 border-t-4 border-blue-800 px-6 py-12 text-center md:grid-cols-3 md:text-left"
+      >
+        <div>
+          <h3 class="mb-4 text-xl font-semibold text-white">Kontak</h3>
+          <div class="space-y-3">
+            <!-- Kontak -->
+            <div
+              class="flex items-center justify-center gap-3 md:justify-start"
+            >
+              <span
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-blue-800 text-white"
+                ><i class="fas fa-phone-alt"></i
+              ></span>
+              <span>0811-431-0075</span>
+            </div>
+            <!-- email -->
+            <div
+              class="flex items-center justify-center gap-3 md:justify-start"
+            >
+              <span
+                class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-blue-800 text-white"
+                ><i class="fas fa-envelope"></i
+              ></span>
+              <span>bps7500@bps.go.id</span>
+            </div>
+          </div>
+        </div>
+        <!-- Sosial Media -->
+        <div>
+          <h3 class="mb-4 text-xl font-semibold text-white">Sosial Media</h3>
+          <ul class="flex justify-center gap-4 md:justify-start">
+            <li>
+              <a
+                href="https://www.facebook.com/share/1Z4sUZLTHf/"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow transition-colors duration-200 hover:bg-[#1877f3] hover:text-white"
+                aria-label="Facebook"
+                target="_blank"
+                ><i class="fab fa-facebook-f fa-lg"></i
+              ></a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.instagram.com/bps_gorontalo?igsh=MWdqOXVwcGJ2eTI3Nw=="
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-pink-500 shadow transition-colors duration-200 hover:bg-[#e4405f] hover:text-white"
+                aria-label="Instagram"
+                target="_blank"
+                ><i class="fab fa-instagram fa-lg"></i
+              ></a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/@bpsprovgorontalo"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-red-600 shadow transition-colors duration-200 hover:bg-[#ff0000] hover:text-white"
+                aria-label="YouTube"
+                target="_blank"
+                ><i class="fab fa-youtube fa-lg"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+        <!-- Alamat -->
+        <div>
+          <h3 class="mb-4 text-xl font-semibold text-white">Alamat</h3>
+          <address class="space-y-2 not-italic">
+            <p>Jl. Prof. Dr. Aloe Saboe No.117</p>
+            <p>Toto Selatan, Kecamatan Kabila</p>
+            <p>Kabupaten Bone Bolango, Gorontalo 96128</p>
+            <p>Indonesia</p>
+          </address>
+        </div>
+      </div>
+
+      <div
+        class="mt-8 border-t border-gray-700 pt-6 text-center text-sm text-gray-500"
+      >
+        <div
+          class="animate__animated animate__fadeInUp inline-block rounded-xl bg-gradient-to-r from-blue-700 via-purple-500 to-pink-500 px-6 py-3 font-semibold text-white shadow-lg"
+        >
+          &copy; 2025 <span class="font-bold">BPS PROVINSI GORONTALO</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Animate.css for dropdown animation -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <!-- Scroll Reveal Animation -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Modal Pop Up Gambar Dokumentasi -->
+    <div
+      id="imageModal"
+      class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60 hidden"
+      onclick="modalBackdropClick(event)"
+    >
+      <div
+        class="rounded-lg shadow-lg max-w-xs sm:max-w-md md:max-w-lg relative"
+        onclick="event.stopPropagation()"
+      >
+        <button
+          onclick="closeImageModal()"
+          class="absolute top-2 right-2 text-gray-500 hover:text-red-500 text-2xl font-bold"
+        >
+          &times;
+        </button>
+        <img id="modalImage" src="" alt="Dokumentasi" class="w-full rounded" />
+        <div id="modalCaption" class="text-center text-gray-700 text-sm"></div>
+      </div>
+    </div>
+
+    <script src="/js/dash.js"></script>
+  </body>
+</html>
